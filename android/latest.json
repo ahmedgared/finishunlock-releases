@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
   "versionCode": 1,
-  "url": "",
-  "sha256": "",
-  "notes": "Pending first published build.",
-  "publishedAt": ""
+  "url": "https://github.com/ahmedgared/finishunlock-releases/releases/download/android-v1.0.0/FinishUnlock-arm64.apk",
+  "sha256": "c2f56ab44aa3014355e82488862bb5dfc25bde370a29052899f5ba6ec1a125f7",
+  "notes": "arm64-v8a release APK, R8 minified, signed with the project release key. First build on the persistent key: uninstall any earlier Finish Unlock build once before installing this one.",
+  "publishedAt": "2026-12-22T16:07:35Z"
 }
