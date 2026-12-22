@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "url": "https://github.com/ahmedgared/finishunlock-releases/releases/download/windows-v1.0.0/FinishUnlock-Setup.msi",
-  "sha256": "66ef85ece33d809ae5745f4b06449492342a0f375ccd5dd61d8b9056e5afbd3b",
+  "sha256": "dcb42aba5e3f39ce1f712d8eed04bdc1fc85f9cb513dee5794ef01901707fccf",
   "notes": "Windows installer 1.0.0: WPF control center, Finish Unlock service, credential provider. Unsigned build.",
-  "publishedAt": "2026-12-22T16:10:02Z"
+  "publishedAt": "2026-12-22T16:18:24Z"
 }
