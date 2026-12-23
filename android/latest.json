@@ -1,8 +1,8 @@
 {
-  "version": "1.0.6",
-  "versionCode": 6,
-  "url": "https://github.com/ahmedgared/finishunlock-releases/releases/download/android-v1.0.6/FinishUnlock-arm64.apk",
-  "sha256": "5bbd6ad0df644342510a8feca2b07e8ce808f94aa24ef8f536418169f6d9a8d1",
+  "version": "1.0.7",
+  "versionCode": 7,
+  "url": "https://github.com/ahmedgared/finishunlock-releases/releases/download/android-v1.0.7/FinishUnlock-arm64.apk",
+  "sha256": "f9a44f2fd8ae47b12e2ade8f7fecb01ed724879a17d785cae709f191fa29983b",
   "notes": "arm64-v8a release APK, R8 minified, signed with the project release key. If an earlier Finish Unlock build signed with a different key is installed, uninstall it once before installing this one.",
-  "publishedAt": "2026-12-22T21:52:22Z"
+  "publishedAt": "2026-12-23T05:57:27Z"
 }
