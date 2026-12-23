@@ -1,7 +1,7 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/ahmedgared/finishunlock-releases/releases/download/windows-v1.0.7/FinishUnlock-Setup.exe",
-  "sha256": "66aed43c493c9f57ec01131ce63ea16638dbfaf97747c45d550ee141b78924e3",
-  "notes": "Finish Unlock for Windows 1.0.7. FinishUnlock-Setup.exe installs the control center, the service and the credential provider, and can remove them again (--uninstall). The MSI is still published for reference. Unsigned build.",
-  "publishedAt": "2026-12-23T05:54:10Z"
+  "version": "1.0.8",
+  "url": "https://github.com/ahmedgared/finishunlock-releases/releases/download/windows-v1.0.8/FinishUnlock-Setup.exe",
+  "sha256": "b5294b649dcee7e777f785ba3a2594c253daa40c3ae6f1c3cb5fa9856e7fa688",
+  "notes": "Finish Unlock for Windows 1.0.8. FinishUnlock-Setup.exe installs the control center, the service and the credential provider, and can remove them again (--uninstall). The MSI is still published for reference. Unsigned build.",
+  "publishedAt": "2026-12-23T08:29:27Z"
 }
